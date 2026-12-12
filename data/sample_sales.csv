@@ -1,0 +1,601 @@
+date,product_id,product_name,units_sold,current_stock
+2026-08-14,P-100,Packaged Foods,66,456
+2026-08-15,P-100,Packaged Foods,61,341
+2026-08-16,P-100,Packaged Foods,44,433
+2026-08-17,P-100,Packaged Foods,38,369
+2026-08-18,P-100,Packaged Foods,47,428
+2026-08-19,P-100,Packaged Foods,37,498
+2026-08-20,P-100,Packaged Foods,42,565
+2026-08-21,P-100,Packaged Foods,66,398
+2026-08-22,P-100,Packaged Foods,76,433
+2026-08-23,P-100,Packaged Foods,62,439
+2026-08-24,P-100,Packaged Foods,52,508
+2026-08-25,P-100,Packaged Foods,45,387
+2026-08-26,P-100,Packaged Foods,55,416
+2026-08-27,P-100,Packaged Foods,42,577
+2026-08-28,P-100,Packaged Foods,50,282
+2026-08-29,P-100,Packaged Foods,61,472
+2026-08-30,P-100,Packaged Foods,70,415
+2026-08-31,P-100,Packaged Foods,44,444
+2026-09-01,P-100,Packaged Foods,49,437
+2026-09-02,P-100,Packaged Foods,47,463
+2026-09-03,P-100,Packaged Foods,59,256
+2026-09-04,P-100,Packaged Foods,64,443
+2026-09-05,P-100,Packaged Foods,73,373
+2026-09-06,P-100,Packaged Foods,51,363
+2026-09-07,P-100,Packaged Foods,49,370
+2026-09-08,P-100,Packaged Foods,46,514
+2026-09-09,P-100,Packaged Foods,48,367
+2026-09-10,P-100,Packaged Foods,55,446
+2026-09-11,P-100,Packaged Foods,69,368
+2026-09-12,P-100,Packaged Foods,58,423
+2026-09-13,P-100,Packaged Foods,61,325
+2026-09-14,P-100,Packaged Foods,41,454
+2026-09-15,P-100,Packaged Foods,51,438
+2026-09-16,P-100,Packaged Foods,50,374
+2026-09-17,P-100,Packaged Foods,48,515
+2026-09-18,P-100,Packaged Foods,54,520
+2026-09-19,P-100,Packaged Foods,57,641
+2026-09-20,P-100,Packaged Foods,44,547
+2026-09-21,P-100,Packaged Foods,37,423
+2026-09-22,P-100,Packaged Foods,47,385
+2026-09-23,P-100,Packaged Foods,63,438
+2026-09-24,P-100,Packaged Foods,43,478
+2026-09-25,P-100,Packaged Foods,62,349
+2026-09-26,P-100,Packaged Foods,65,436
+2026-09-27,P-100,Packaged Foods,58,483
+2026-09-28,P-100,Packaged Foods,41,402
+2026-09-29,P-100,Packaged Foods,51,454
+2026-09-30,P-100,Packaged Foods,38,392
+2026-10-01,P-100,Packaged Foods,46,413
+2026-10-02,P-100,Packaged Foods,70,404
+2026-10-03,P-100,Packaged Foods,63,551
+2026-10-04,P-100,Packaged Foods,54,463
+2026-10-05,P-100,Packaged Foods,48,446
+2026-10-06,P-100,Packaged Foods,45,481
+2026-10-07,P-100,Packaged Foods,49,383
+2026-10-08,P-100,Packaged Foods,41,423
+2026-10-09,P-100,Packaged Foods,63,415
+2026-10-10,P-100,Packaged Foods,66,461
+2026-10-11,P-100,Packaged Foods,48,242
+2026-10-12,P-100,Packaged Foods,41,412
+2026-10-13,P-100,Packaged Foods,34,469
+2026-10-14,P-100,Packaged Foods,46,459
+2026-10-15,P-100,Packaged Foods,45,446
+2026-10-16,P-100,Packaged Foods,52,508
+2026-10-17,P-100,Packaged Foods,61,331
+2026-10-18,P-100,Packaged Foods,53,436
+2026-10-19,P-100,Packaged Foods,39,334
+2026-10-20,P-100,Packaged Foods,52,379
+2026-10-21,P-100,Packaged Foods,57,384
+2026-10-22,P-100,Packaged Foods,50,428
+2026-10-23,P-100,Packaged Foods,58,622
+2026-10-24,P-100,Packaged Foods,59,581
+2026-10-25,P-100,Packaged Foods,57,381
+2026-10-26,P-100,Packaged Foods,50,492
+2026-10-27,P-100,Packaged Foods,53,335
+2026-10-28,P-100,Packaged Foods,53,403
+2026-10-29,P-100,Packaged Foods,52,422
+2026-10-30,P-100,Packaged Foods,60,546
+2026-10-31,P-100,Packaged Foods,68,299
+2026-11-01,P-100,Packaged Foods,64,438
+2026-11-02,P-100,Packaged Foods,45,300
+2026-11-03,P-100,Packaged Foods,52,396
+2026-11-04,P-100,Packaged Foods,58,464
+2026-11-05,P-100,Packaged Foods,60,405
+2026-11-06,P-100,Packaged Foods,51,501
+2026-11-07,P-100,Packaged Foods,71,408
+2026-11-08,P-100,Packaged Foods,55,368
+2026-11-09,P-100,Packaged Foods,35,347
+2026-11-10,P-100,Packaged Foods,50,547
+2026-11-11,P-100,Packaged Foods,56,547
+2026-11-12,P-100,Packaged Foods,50,522
+2026-11-13,P-100,Packaged Foods,62,537
+2026-11-14,P-100,Packaged Foods,77,434
+2026-11-15,P-100,Packaged Foods,60,519
+2026-11-16,P-100,Packaged Foods,41,276
+2026-11-17,P-100,Packaged Foods,56,588
+2026-11-18,P-100,Packaged Foods,42,447
+2026-11-19,P-100,Packaged Foods,49,411
+2026-11-20,P-100,Packaged Foods,58,494
+2026-11-21,P-100,Packaged Foods,66,418
+2026-11-22,P-100,Packaged Foods,52,484
+2026-11-23,P-100,Packaged Foods,42,404
+2026-11-24,P-100,Packaged Foods,50,327
+2026-11-25,P-100,Packaged Foods,53,315
+2026-11-26,P-100,Packaged Foods,54,416
+2026-11-27,P-100,Packaged Foods,60,417
+2026-11-28,P-100,Packaged Foods,63,468
+2026-11-29,P-100,Packaged Foods,57,398
+2026-11-30,P-100,Packaged Foods,43,383
+2026-12-01,P-100,Packaged Foods,48,409
+2026-12-02,P-100,Packaged Foods,40,550
+2026-12-03,P-100,Packaged Foods,50,383
+2026-12-04,P-100,Packaged Foods,62,281
+2026-12-05,P-100,Packaged Foods,62,454
+2026-12-06,P-100,Packaged Foods,53,436
+2026-12-07,P-100,Packaged Foods,39,405
+2026-12-08,P-100,Packaged Foods,46,442
+2026-12-09,P-100,Packaged Foods,42,452
+2026-12-10,P-100,Packaged Foods,52,387
+2026-12-11,P-100,Packaged Foods,54,440
+2026-08-14,P-200,Beverages,98,1024
+2026-08-15,P-200,Beverages,87,853
+2026-08-16,P-200,Beverages,76,949
+2026-08-17,P-200,Beverages,62,943
+2026-08-18,P-200,Beverages,83,931
+2026-08-19,P-200,Beverages,79,944
+2026-08-20,P-200,Beverages,72,891
+2026-08-21,P-200,Beverages,88,853
+2026-08-22,P-200,Beverages,112,965
+2026-08-23,P-200,Beverages,60,820
+2026-08-24,P-200,Beverages,65,905
+2026-08-25,P-200,Beverages,66,871
+2026-08-26,P-200,Beverages,74,855
+2026-08-27,P-200,Beverages,87,900
+2026-08-28,P-200,Beverages,88,874
+2026-08-29,P-200,Beverages,101,790
+2026-08-30,P-200,Beverages,81,969
+2026-08-31,P-200,Beverages,76,658
+2026-09-01,P-200,Beverages,97,841
+2026-09-02,P-200,Beverages,86,765
+2026-09-03,P-200,Beverages,89,912
+2026-09-04,P-200,Beverages,93,878
+2026-09-05,P-200,Beverages,99,987
+2026-09-06,P-200,Beverages,79,883
+2026-09-07,P-200,Beverages,63,738
+2026-09-08,P-200,Beverages,75,905
+2026-09-09,P-200,Beverages,73,766
+2026-09-10,P-200,Beverages,78,892
+2026-09-11,P-200,Beverages,92,915
+2026-09-12,P-200,Beverages,88,1017
+2026-09-13,P-200,Beverages,91,992
+2026-09-14,P-200,Beverages,69,1048
+2026-09-15,P-200,Beverages,79,1028
+2026-09-16,P-200,Beverages,78,925
+2026-09-17,P-200,Beverages,84,836
+2026-09-18,P-200,Beverages,87,931
+2026-09-19,P-200,Beverages,90,653
+2026-09-20,P-200,Beverages,75,832
+2026-09-21,P-200,Beverages,70,709
+2026-09-22,P-200,Beverages,62,1077
+2026-09-23,P-200,Beverages,50,880
+2026-09-24,P-200,Beverages,69,729
+2026-09-25,P-200,Beverages,85,816
+2026-09-26,P-200,Beverages,66,845
+2026-09-27,P-200,Beverages,64,1022
+2026-09-28,P-200,Beverages,60,792
+2026-09-29,P-200,Beverages,68,1109
+2026-09-30,P-200,Beverages,57,802
+2026-10-01,P-200,Beverages,71,913
+2026-10-02,P-200,Beverages,83,750
+2026-10-03,P-200,Beverages,88,785
+2026-10-04,P-200,Beverages,67,1003
+2026-10-05,P-200,Beverages,51,970
+2026-10-06,P-200,Beverages,61,924
+2026-10-07,P-200,Beverages,68,974
+2026-10-08,P-200,Beverages,77,830
+2026-10-09,P-200,Beverages,95,971
+2026-10-10,P-200,Beverages,95,1012
+2026-10-11,P-200,Beverages,69,902
+2026-10-12,P-200,Beverages,58,939
+2026-10-13,P-200,Beverages,80,1104
+2026-10-14,P-200,Beverages,99,1102
+2026-10-15,P-200,Beverages,86,903
+2026-10-16,P-200,Beverages,73,912
+2026-10-17,P-200,Beverages,85,804
+2026-10-18,P-200,Beverages,73,956
+2026-10-19,P-200,Beverages,59,1005
+2026-10-20,P-200,Beverages,72,956
+2026-10-21,P-200,Beverages,81,900
+2026-10-22,P-200,Beverages,74,1064
+2026-10-23,P-200,Beverages,93,753
+2026-10-24,P-200,Beverages,93,1073
+2026-10-25,P-200,Beverages,83,1041
+2026-10-26,P-200,Beverages,48,959
+2026-10-27,P-200,Beverages,51,987
+2026-10-28,P-200,Beverages,62,1061
+2026-10-29,P-200,Beverages,71,926
+2026-10-30,P-200,Beverages,91,912
+2026-10-31,P-200,Beverages,82,990
+2026-11-01,P-200,Beverages,78,1171
+2026-11-02,P-200,Beverages,62,937
+2026-11-03,P-200,Beverages,69,1095
+2026-11-04,P-200,Beverages,90,978
+2026-11-05,P-200,Beverages,90,821
+2026-11-06,P-200,Beverages,83,1050
+2026-11-07,P-200,Beverages,92,882
+2026-11-08,P-200,Beverages,71,872
+2026-11-09,P-200,Beverages,71,905
+2026-11-10,P-200,Beverages,61,996
+2026-11-11,P-200,Beverages,80,644
+2026-11-12,P-200,Beverages,73,875
+2026-11-13,P-200,Beverages,89,928
+2026-11-14,P-200,Beverages,111,902
+2026-11-15,P-200,Beverages,86,1053
+2026-11-16,P-200,Beverages,82,878
+2026-11-17,P-200,Beverages,90,726
+2026-11-18,P-200,Beverages,93,961
+2026-11-19,P-200,Beverages,75,858
+2026-11-20,P-200,Beverages,95,1050
+2026-11-21,P-200,Beverages,109,942
+2026-11-22,P-200,Beverages,82,920
+2026-11-23,P-200,Beverages,56,867
+2026-11-24,P-200,Beverages,66,872
+2026-11-25,P-200,Beverages,81,875
+2026-11-26,P-200,Beverages,65,1022
+2026-11-27,P-200,Beverages,91,953
+2026-11-28,P-200,Beverages,92,881
+2026-11-29,P-200,Beverages,80,1057
+2026-11-30,P-200,Beverages,53,999
+2026-12-01,P-200,Beverages,70,980
+2026-12-02,P-200,Beverages,69,732
+2026-12-03,P-200,Beverages,86,866
+2026-12-04,P-200,Beverages,92,979
+2026-12-05,P-200,Beverages,78,853
+2026-12-06,P-200,Beverages,77,966
+2026-12-07,P-200,Beverages,67,988
+2026-12-08,P-200,Beverages,66,1049
+2026-12-09,P-200,Beverages,71,901
+2026-12-10,P-200,Beverages,69,789
+2026-12-11,P-200,Beverages,83,936
+2026-08-14,P-300,Personal Care,32,206
+2026-08-15,P-300,Personal Care,34,138
+2026-08-16,P-300,Personal Care,24,115
+2026-08-17,P-300,Personal Care,23,142
+2026-08-18,P-300,Personal Care,24,137
+2026-08-19,P-300,Personal Care,23,166
+2026-08-20,P-300,Personal Care,31,81
+2026-08-21,P-300,Personal Care,27,99
+2026-08-22,P-300,Personal Care,35,90
+2026-08-23,P-300,Personal Care,30,152
+2026-08-24,P-300,Personal Care,26,165
+2026-08-25,P-300,Personal Care,21,49
+2026-08-26,P-300,Personal Care,29,94
+2026-08-27,P-300,Personal Care,26,82
+2026-08-28,P-300,Personal Care,31,143
+2026-08-29,P-300,Personal Care,31,71
+2026-08-30,P-300,Personal Care,34,145
+2026-08-31,P-300,Personal Care,18,52
+2026-09-01,P-300,Personal Care,27,152
+2026-09-02,P-300,Personal Care,34,145
+2026-09-03,P-300,Personal Care,31,110
+2026-09-04,P-300,Personal Care,33,104
+2026-09-05,P-300,Personal Care,39,134
+2026-09-06,P-300,Personal Care,33,131
+2026-09-07,P-300,Personal Care,20,119
+2026-09-08,P-300,Personal Care,29,133
+2026-09-09,P-300,Personal Care,21,159
+2026-09-10,P-300,Personal Care,27,171
+2026-09-11,P-300,Personal Care,31,87
+2026-09-12,P-300,Personal Care,37,76
+2026-09-13,P-300,Personal Care,33,101
+2026-09-14,P-300,Personal Care,25,67
+2026-09-15,P-300,Personal Care,25,100
+2026-09-16,P-300,Personal Care,31,92
+2026-09-17,P-300,Personal Care,27,90
+2026-09-18,P-300,Personal Care,31,126
+2026-09-19,P-300,Personal Care,37,147
+2026-09-20,P-300,Personal Care,23,191
+2026-09-21,P-300,Personal Care,22,164
+2026-09-22,P-300,Personal Care,23,151
+2026-09-23,P-300,Personal Care,25,111
+2026-09-24,P-300,Personal Care,26,91
+2026-09-25,P-300,Personal Care,31,137
+2026-09-26,P-300,Personal Care,34,170
+2026-09-27,P-300,Personal Care,30,140
+2026-09-28,P-300,Personal Care,24,130
+2026-09-29,P-300,Personal Care,26,121
+2026-09-30,P-300,Personal Care,18,98
+2026-10-01,P-300,Personal Care,22,107
+2026-10-02,P-300,Personal Care,28,128
+2026-10-03,P-300,Personal Care,33,86
+2026-10-04,P-300,Personal Care,25,150
+2026-10-05,P-300,Personal Care,22,171
+2026-10-06,P-300,Personal Care,22,208
+2026-10-07,P-300,Personal Care,22,68
+2026-10-08,P-300,Personal Care,24,74
+2026-10-09,P-300,Personal Care,30,120
+2026-10-10,P-300,Personal Care,26,130
+2026-10-11,P-300,Personal Care,29,101
+2026-10-12,P-300,Personal Care,19,95
+2026-10-13,P-300,Personal Care,21,72
+2026-10-14,P-300,Personal Care,23,83
+2026-10-15,P-300,Personal Care,25,164
+2026-10-16,P-300,Personal Care,31,132
+2026-10-17,P-300,Personal Care,34,146
+2026-10-18,P-300,Personal Care,24,137
+2026-10-19,P-300,Personal Care,23,113
+2026-10-20,P-300,Personal Care,25,91
+2026-10-21,P-300,Personal Care,26,144
+2026-10-22,P-300,Personal Care,26,112
+2026-10-23,P-300,Personal Care,30,91
+2026-10-24,P-300,Personal Care,30,143
+2026-10-25,P-300,Personal Care,31,154
+2026-10-26,P-300,Personal Care,21,140
+2026-10-27,P-300,Personal Care,22,132
+2026-10-28,P-300,Personal Care,24,79
+2026-10-29,P-300,Personal Care,28,112
+2026-10-30,P-300,Personal Care,30,93
+2026-10-31,P-300,Personal Care,39,141
+2026-11-01,P-300,Personal Care,26,148
+2026-11-02,P-300,Personal Care,23,96
+2026-11-03,P-300,Personal Care,23,159
+2026-11-04,P-300,Personal Care,26,139
+2026-11-05,P-300,Personal Care,26,142
+2026-11-06,P-300,Personal Care,34,142
+2026-11-07,P-300,Personal Care,36,162
+2026-11-08,P-300,Personal Care,32,103
+2026-11-09,P-300,Personal Care,29,108
+2026-11-10,P-300,Personal Care,24,125
+2026-11-11,P-300,Personal Care,30,142
+2026-11-12,P-300,Personal Care,26,108
+2026-11-13,P-300,Personal Care,36,134
+2026-11-14,P-300,Personal Care,37,67
+2026-11-15,P-300,Personal Care,31,135
+2026-11-16,P-300,Personal Care,20,56
+2026-11-17,P-300,Personal Care,27,154
+2026-11-18,P-300,Personal Care,24,112
+2026-11-19,P-300,Personal Care,33,184
+2026-11-20,P-300,Personal Care,33,41
+2026-11-21,P-300,Personal Care,36,159
+2026-11-22,P-300,Personal Care,38,163
+2026-11-23,P-300,Personal Care,26,115
+2026-11-24,P-300,Personal Care,22,96
+2026-11-25,P-300,Personal Care,25,104
+2026-11-26,P-300,Personal Care,31,129
+2026-11-27,P-300,Personal Care,26,113
+2026-11-28,P-300,Personal Care,39,156
+2026-11-29,P-300,Personal Care,34,85
+2026-11-30,P-300,Personal Care,24,112
+2026-12-01,P-300,Personal Care,22,99
+2026-12-02,P-300,Personal Care,21,63
+2026-12-03,P-300,Personal Care,28,118
+2026-12-04,P-300,Personal Care,30,171
+2026-12-05,P-300,Personal Care,32,146
+2026-12-06,P-300,Personal Care,25,80
+2026-12-07,P-300,Personal Care,20,104
+2026-12-08,P-300,Personal Care,23,126
+2026-12-09,P-300,Personal Care,30,90
+2026-12-10,P-300,Personal Care,22,143
+2026-12-11,P-300,Personal Care,34,190
+2026-08-14,P-400,Household Supplies,35,248
+2026-08-15,P-400,Household Supplies,36,220
+2026-08-16,P-400,Household Supplies,32,197
+2026-08-17,P-400,Household Supplies,23,283
+2026-08-18,P-400,Household Supplies,36,246
+2026-08-19,P-400,Household Supplies,30,304
+2026-08-20,P-400,Household Supplies,40,212
+2026-08-21,P-400,Household Supplies,46,248
+2026-08-22,P-400,Household Supplies,47,262
+2026-08-23,P-400,Household Supplies,42,225
+2026-08-24,P-400,Household Supplies,25,175
+2026-08-25,P-400,Household Supplies,35,204
+2026-08-26,P-400,Household Supplies,37,136
+2026-08-27,P-400,Household Supplies,35,204
+2026-08-28,P-400,Household Supplies,49,210
+2026-08-29,P-400,Household Supplies,43,229
+2026-08-30,P-400,Household Supplies,44,346
+2026-08-31,P-400,Household Supplies,25,308
+2026-09-01,P-400,Household Supplies,26,289
+2026-09-02,P-400,Household Supplies,42,278
+2026-09-03,P-400,Household Supplies,28,179
+2026-09-04,P-400,Household Supplies,50,246
+2026-09-05,P-400,Household Supplies,50,227
+2026-09-06,P-400,Household Supplies,40,240
+2026-09-07,P-400,Household Supplies,28,271
+2026-09-08,P-400,Household Supplies,43,172
+2026-09-09,P-400,Household Supplies,31,178
+2026-09-10,P-400,Household Supplies,34,231
+2026-09-11,P-400,Household Supplies,44,250
+2026-09-12,P-400,Household Supplies,46,166
+2026-09-13,P-400,Household Supplies,37,174
+2026-09-14,P-400,Household Supplies,29,248
+2026-09-15,P-400,Household Supplies,33,286
+2026-09-16,P-400,Household Supplies,35,275
+2026-09-17,P-400,Household Supplies,48,263
+2026-09-18,P-400,Household Supplies,34,166
+2026-09-19,P-400,Household Supplies,43,261
+2026-09-20,P-400,Household Supplies,35,253
+2026-09-21,P-400,Household Supplies,26,211
+2026-09-22,P-400,Household Supplies,30,318
+2026-09-23,P-400,Household Supplies,37,159
+2026-09-24,P-400,Household Supplies,33,303
+2026-09-25,P-400,Household Supplies,39,335
+2026-09-26,P-400,Household Supplies,42,236
+2026-09-27,P-400,Household Supplies,34,216
+2026-09-28,P-400,Household Supplies,26,253
+2026-09-29,P-400,Household Supplies,35,209
+2026-09-30,P-400,Household Supplies,34,164
+2026-10-01,P-400,Household Supplies,33,254
+2026-10-02,P-400,Household Supplies,37,188
+2026-10-03,P-400,Household Supplies,42,274
+2026-10-04,P-400,Household Supplies,39,252
+2026-10-05,P-400,Household Supplies,34,212
+2026-10-06,P-400,Household Supplies,32,150
+2026-10-07,P-400,Household Supplies,31,229
+2026-10-08,P-400,Household Supplies,41,287
+2026-10-09,P-400,Household Supplies,41,179
+2026-10-10,P-400,Household Supplies,38,232
+2026-10-11,P-400,Household Supplies,28,205
+2026-10-12,P-400,Household Supplies,29,222
+2026-10-13,P-400,Household Supplies,25,316
+2026-10-14,P-400,Household Supplies,33,224
+2026-10-15,P-400,Household Supplies,27,267
+2026-10-16,P-400,Household Supplies,36,203
+2026-10-17,P-400,Household Supplies,37,284
+2026-10-18,P-400,Household Supplies,26,175
+2026-10-19,P-400,Household Supplies,30,241
+2026-10-20,P-400,Household Supplies,32,209
+2026-10-21,P-400,Household Supplies,34,190
+2026-10-22,P-400,Household Supplies,31,214
+2026-10-23,P-400,Household Supplies,36,245
+2026-10-24,P-400,Household Supplies,42,191
+2026-10-25,P-400,Household Supplies,31,308
+2026-10-26,P-400,Household Supplies,24,230
+2026-10-27,P-400,Household Supplies,25,164
+2026-10-28,P-400,Household Supplies,34,303
+2026-10-29,P-400,Household Supplies,41,202
+2026-10-30,P-400,Household Supplies,36,261
+2026-10-31,P-400,Household Supplies,49,187
+2026-11-01,P-400,Household Supplies,34,296
+2026-11-02,P-400,Household Supplies,26,264
+2026-11-03,P-400,Household Supplies,30,244
+2026-11-04,P-400,Household Supplies,29,247
+2026-11-05,P-400,Household Supplies,32,166
+2026-11-06,P-400,Household Supplies,39,284
+2026-11-07,P-400,Household Supplies,47,226
+2026-11-08,P-400,Household Supplies,42,194
+2026-11-09,P-400,Household Supplies,35,161
+2026-11-10,P-400,Household Supplies,42,248
+2026-11-11,P-400,Household Supplies,36,113
+2026-11-12,P-400,Household Supplies,38,223
+2026-11-13,P-400,Household Supplies,46,171
+2026-11-14,P-400,Household Supplies,53,216
+2026-11-15,P-400,Household Supplies,41,197
+2026-11-16,P-400,Household Supplies,41,198
+2026-11-17,P-400,Household Supplies,35,273
+2026-11-18,P-400,Household Supplies,46,228
+2026-11-19,P-400,Household Supplies,36,213
+2026-11-20,P-400,Household Supplies,43,257
+2026-11-21,P-400,Household Supplies,46,175
+2026-11-22,P-400,Household Supplies,39,235
+2026-11-23,P-400,Household Supplies,28,272
+2026-11-24,P-400,Household Supplies,39,114
+2026-11-25,P-400,Household Supplies,38,259
+2026-11-26,P-400,Household Supplies,43,267
+2026-11-27,P-400,Household Supplies,49,283
+2026-11-28,P-400,Household Supplies,41,202
+2026-11-29,P-400,Household Supplies,35,255
+2026-11-30,P-400,Household Supplies,28,182
+2026-12-01,P-400,Household Supplies,35,297
+2026-12-02,P-400,Household Supplies,34,199
+2026-12-03,P-400,Household Supplies,32,217
+2026-12-04,P-400,Household Supplies,40,237
+2026-12-05,P-400,Household Supplies,46,234
+2026-12-06,P-400,Household Supplies,28,275
+2026-12-07,P-400,Household Supplies,41,187
+2026-12-08,P-400,Household Supplies,26,291
+2026-12-09,P-400,Household Supplies,40,240
+2026-12-10,P-400,Household Supplies,43,316
+2026-12-11,P-400,Household Supplies,42,348
+2026-08-14,P-500,Dairy Products,55,701
+2026-08-15,P-500,Dairy Products,66,546
+2026-08-16,P-500,Dairy Products,62,577
+2026-08-17,P-500,Dairy Products,50,796
+2026-08-18,P-500,Dairy Products,59,570
+2026-08-19,P-500,Dairy Products,55,590
+2026-08-20,P-500,Dairy Products,50,775
+2026-08-21,P-500,Dairy Products,66,763
+2026-08-22,P-500,Dairy Products,68,535
+2026-08-23,P-500,Dairy Products,61,645
+2026-08-24,P-500,Dairy Products,58,503
+2026-08-25,P-500,Dairy Products,47,594
+2026-08-26,P-500,Dairy Products,63,644
+2026-08-27,P-500,Dairy Products,50,727
+2026-08-28,P-500,Dairy Products,73,639
+2026-08-29,P-500,Dairy Products,83,528
+2026-08-30,P-500,Dairy Products,75,751
+2026-08-31,P-500,Dairy Products,56,542
+2026-09-01,P-500,Dairy Products,55,623
+2026-09-02,P-500,Dairy Products,63,696
+2026-09-03,P-500,Dairy Products,59,587
+2026-09-04,P-500,Dairy Products,76,614
+2026-09-05,P-500,Dairy Products,78,532
+2026-09-06,P-500,Dairy Products,64,605
+2026-09-07,P-500,Dairy Products,61,597
+2026-09-08,P-500,Dairy Products,69,669
+2026-09-09,P-500,Dairy Products,63,641
+2026-09-10,P-500,Dairy Products,65,576
+2026-09-11,P-500,Dairy Products,68,718
+2026-09-12,P-500,Dairy Products,73,695
+2026-09-13,P-500,Dairy Products,61,623
+2026-09-14,P-500,Dairy Products,57,716
+2026-09-15,P-500,Dairy Products,59,535
+2026-09-16,P-500,Dairy Products,51,546
+2026-09-17,P-500,Dairy Products,67,519
+2026-09-18,P-500,Dairy Products,76,603
+2026-09-19,P-500,Dairy Products,62,549
+2026-09-20,P-500,Dairy Products,66,530
+2026-09-21,P-500,Dairy Products,51,642
+2026-09-22,P-500,Dairy Products,38,424
+2026-09-23,P-500,Dairy Products,50,470
+2026-09-24,P-500,Dairy Products,61,594
+2026-09-25,P-500,Dairy Products,61,619
+2026-09-26,P-500,Dairy Products,74,436
+2026-09-27,P-500,Dairy Products,53,571
+2026-09-28,P-500,Dairy Products,58,584
+2026-09-29,P-500,Dairy Products,61,492
+2026-09-30,P-500,Dairy Products,45,650
+2026-10-01,P-500,Dairy Products,53,720
+2026-10-02,P-500,Dairy Products,70,518
+2026-10-03,P-500,Dairy Products,59,681
+2026-10-04,P-500,Dairy Products,61,637
+2026-10-05,P-500,Dairy Products,37,630
+2026-10-06,P-500,Dairy Products,40,635
+2026-10-07,P-500,Dairy Products,57,542
+2026-10-08,P-500,Dairy Products,50,878
+2026-10-09,P-500,Dairy Products,65,612
+2026-10-10,P-500,Dairy Products,60,656
+2026-10-11,P-500,Dairy Products,59,630
+2026-10-12,P-500,Dairy Products,54,654
+2026-10-13,P-500,Dairy Products,69,563
+2026-10-14,P-500,Dairy Products,48,682
+2026-10-15,P-500,Dairy Products,50,679
+2026-10-16,P-500,Dairy Products,55,614
+2026-10-17,P-500,Dairy Products,84,614
+2026-10-18,P-500,Dairy Products,62,770
+2026-10-19,P-500,Dairy Products,51,570
+2026-10-20,P-500,Dairy Products,51,749
+2026-10-21,P-500,Dairy Products,66,731
+2026-10-22,P-500,Dairy Products,59,553
+2026-10-23,P-500,Dairy Products,69,476
+2026-10-24,P-500,Dairy Products,61,546
+2026-10-25,P-500,Dairy Products,61,652
+2026-10-26,P-500,Dairy Products,32,756
+2026-10-27,P-500,Dairy Products,53,674
+2026-10-28,P-500,Dairy Products,70,652
+2026-10-29,P-500,Dairy Products,74,577
+2026-10-30,P-500,Dairy Products,61,610
+2026-10-31,P-500,Dairy Products,69,737
+2026-11-01,P-500,Dairy Products,50,650
+2026-11-02,P-500,Dairy Products,53,642
+2026-11-03,P-500,Dairy Products,54,537
+2026-11-04,P-500,Dairy Products,59,461
+2026-11-05,P-500,Dairy Products,54,563
+2026-11-06,P-500,Dairy Products,64,548
+2026-11-07,P-500,Dairy Products,81,398
+2026-11-08,P-500,Dairy Products,60,465
+2026-11-09,P-500,Dairy Products,54,678
+2026-11-10,P-500,Dairy Products,59,470
+2026-11-11,P-500,Dairy Products,57,541
+2026-11-12,P-500,Dairy Products,65,698
+2026-11-13,P-500,Dairy Products,70,750
+2026-11-14,P-500,Dairy Products,83,721
+2026-11-15,P-500,Dairy Products,65,485
+2026-11-16,P-500,Dairy Products,74,615
+2026-11-17,P-500,Dairy Products,54,484
+2026-11-18,P-500,Dairy Products,46,729
+2026-11-19,P-500,Dairy Products,67,614
+2026-11-20,P-500,Dairy Products,68,643
+2026-11-21,P-500,Dairy Products,88,529
+2026-11-22,P-500,Dairy Products,64,466
+2026-11-23,P-500,Dairy Products,42,555
+2026-11-24,P-500,Dairy Products,59,788
+2026-11-25,P-500,Dairy Products,65,636
+2026-11-26,P-500,Dairy Products,64,692
+2026-11-27,P-500,Dairy Products,70,520
+2026-11-28,P-500,Dairy Products,72,610
+2026-11-29,P-500,Dairy Products,70,658
+2026-11-30,P-500,Dairy Products,53,597
+2026-12-01,P-500,Dairy Products,62,639
+2026-12-02,P-500,Dairy Products,70,565
+2026-12-03,P-500,Dairy Products,63,588
+2026-12-04,P-500,Dairy Products,65,699
+2026-12-05,P-500,Dairy Products,77,581
+2026-12-06,P-500,Dairy Products,61,561
+2026-12-07,P-500,Dairy Products,55,633
+2026-12-08,P-500,Dairy Products,58,619
+2026-12-09,P-500,Dairy Products,64,732
+2026-12-10,P-500,Dairy Products,54,562
+2026-12-11,P-500,Dairy Products,66,551

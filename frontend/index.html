@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SupplyChain AI | Business Intelligence</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-icon">S</div><div><b>SupplyChain AI</b><small>Intelligence Platform</small></div></div>
+    <div class="nav-label">WORKSPACE</div>
+    <a class="nav active" href="#overview">▦ <span>Overview</span></a>
+    <a class="nav" href="#forecast-section">⌁ <span>Demand Forecast</span></a>
+    <a class="nav" href="#inventory-section">▤ <span>Inventory Intelligence</span></a>
+    <a class="nav" href="#delivery-section">⇢ <span>Delivery Risk</span></a>
+    <a class="nav" href="#assistant-section">✧ <span>AI Assistant</span></a>
+    <div class="sidebar-bottom"><span class="live-dot"></span> Demo environment <small>v1.0.0</small></div>
+  </aside>
+  <main class="main" id="overview">
+    <header class="topbar"><div><div class="eyebrow">SUPPLY CHAIN CONTROL CENTER</div><h1>Business overview</h1><p>Monitor demand, inventory health and supplier delivery risks.</p></div><div class="top-actions"><button class="btn secondary" id="resetBtn">↻ Reset demo</button><label class="btn primary upload-btn">↑ Upload sales CSV<input type="file" id="csvFile" accept=".csv" hidden></label></div></header>
+    <div id="notice" class="notice" hidden></div>
+    <section class="metrics">
+      <article class="metric"><div class="metric-top"><span>Total products</span><span class="metric-icon blue">▦</span></div><strong id="products">—</strong><small>Products in dataset</small></article>
+      <article class="metric"><div class="metric-top"><span>Units sold (30 days)</span><span class="metric-icon purple">↗</span></div><strong id="units">—</strong><small>Latest 30-day period</small></article>
+      <article class="metric"><div class="metric-top"><span>Shortage risks</span><span class="metric-icon red">!</span></div><strong id="shortages">—</strong><small>Products below 7 days of stock</small></article>
+      <article class="metric"><div class="metric-top"><span>Overstock risks</span><span class="metric-icon amber">⌁</span></div><strong id="overstocks">—</strong><small>Products above 45 days of stock</small></article>
+    </section>
+    <section class="panel" id="forecast-section"><div class="panel-head"><div><h2>Demand forecasting</h2><p>Machine-learning forecast for the next seven days.</p></div><span class="tag">SCIKIT-LEARN · RANDOM FOREST</span></div><div class="chart-wrap"><canvas id="forecastChart"></canvas></div><div id="forecastLegend" class="legend"></div></section>
+    <section class="panel" id="inventory-section"><div class="panel-head"><div><h2>Inventory intelligence</h2><p>Stock coverage and suggested replenishment.</p></div><span class="tag">LIVE DATA ANALYSIS</span></div><div class="table-wrap"><table><thead><tr><th>Product</th><th>Current stock</th><th>Avg. daily demand</th><th>Days of stock</th><th>Suggested reorder</th><th>Status</th></tr></thead><tbody id="inventoryTable"></tbody></table></div></section>
+    <section class="panel" id="delivery-section"><div class="panel-head"><div><h2>Supplier delivery risk</h2><p>Model estimates probability of a delivery delay from order characteristics.</p></div><span class="tag">CLASSIFICATION MODEL</span></div><div class="table-wrap"><table><thead><tr><th>Order</th><th>Supplier</th><th>Distance (km)</th><th>Reliability</th><th>Delay probability</th><th>Risk</th></tr></thead><tbody id="deliveryTable"></tbody></table></div></section>
+    <section class="panel assistant-panel" id="assistant-section"><div class="panel-head"><div><h2>✧ AI business assistant</h2><p>Ask questions about the current dashboard data.</p></div><span class="tag">GEMINI READY</span></div><div class="suggestions"><button class="suggestion">Which products need replenishment?</button><button class="suggestion">Summarize the supply chain risks.</button><button class="suggestion">What should the business prioritize?</button></div><div class="chat-row"><input id="question" placeholder="Ask about demand, inventory or supplier risks..."><button class="btn primary" id="askBtn">Ask AI ↗</button></div><div id="answer" class="answer" hidden></div><small class="footnote">Without a Gemini API key, the assistant uses a transparent local fallback based on dashboard metrics.</small></section>
+    <footer>SupplyChain AI <span>Predictive insights for smarter business decisions.</span></footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body></html>
