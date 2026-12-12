@@ -1,36 +1,260 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SupplyChain AI | Business Intelligence</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111d35">
+  <title>SupplyChain AI | Intelligence Platform</title>
   <link rel="stylesheet" href="/static/style.css">
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
   <aside class="sidebar">
-    <div class="brand"><div class="brand-icon">S</div><div><b>SupplyChain AI</b><small>Intelligence Platform</small></div></div>
+    <div class="brand">
+      <div class="brand-icon">S</div>
+      <div><b>SupplyChain AI</b><small>Intelligence Platform</small></div>
+      <button class="mobile-close" id="closeNav" aria-label="Close menu">×</button>
+    </div>
+
     <div class="nav-label">WORKSPACE</div>
-    <a class="nav active" href="#overview">▦ <span>Overview</span></a>
-    <a class="nav" href="#forecast-section">⌁ <span>Demand Forecast</span></a>
-    <a class="nav" href="#inventory-section">▤ <span>Inventory Intelligence</span></a>
-    <a class="nav" href="#delivery-section">⇢ <span>Delivery Risk</span></a>
-    <a class="nav" href="#assistant-section">✧ <span>AI Assistant</span></a>
-    <div class="sidebar-bottom"><span class="live-dot"></span> Demo environment <small>v1.0.0</small></div>
+    <button class="nav active" data-tab="overview"><span>▦</span> Overview</button>
+    <button class="nav" data-tab="products"><span>▣</span> Products</button>
+    <button class="nav" data-tab="forecast"><span>⌁</span> Demand Forecast</button>
+    <button class="nav" data-tab="inventory"><span>▤</span> Inventory Intelligence</button>
+    <button class="nav" data-tab="delivery"><span>⇢</span> Supplier Risk</button>
+    <button class="nav" data-tab="assistant"><span>✧</span> AI Assistant</button>
+
+    <div class="sidebar-bottom">
+      <span class="live-dot"></span> Demo environment
+      <small>SupplyChain AI · v2.0</small>
+    </div>
   </aside>
-  <main class="main" id="overview">
-    <header class="topbar"><div><div class="eyebrow">SUPPLY CHAIN CONTROL CENTER</div><h1>Business overview</h1><p>Monitor demand, inventory health and supplier delivery risks.</p></div><div class="top-actions"><button class="btn secondary" id="resetBtn">↻ Reset demo</button><label class="btn primary upload-btn">↑ Upload sales CSV<input type="file" id="csvFile" accept=".csv" hidden></label></div></header>
+
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="heading">
+        <div class="eyebrow">SUPPLY CHAIN CONTROL CENTER</div>
+        <h1 id="pageTitle">Business overview</h1>
+        <p id="pageDescription">Monitor demand, inventory health and supplier delivery risks.</p>
+      </div>
+      <div class="top-actions">
+        <button class="btn secondary" id="resetBtn">↻ Reset demo</button>
+        <label class="btn primary upload-btn">↑ Upload sales CSV
+          <input type="file" id="csvFile" accept=".csv" hidden>
+        </label>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      </div>
+    </header>
+
     <div id="notice" class="notice" hidden></div>
-    <section class="metrics">
-      <article class="metric"><div class="metric-top"><span>Total products</span><span class="metric-icon blue">▦</span></div><strong id="products">—</strong><small>Products in dataset</small></article>
-      <article class="metric"><div class="metric-top"><span>Units sold (30 days)</span><span class="metric-icon purple">↗</span></div><strong id="units">—</strong><small>Latest 30-day period</small></article>
-      <article class="metric"><div class="metric-top"><span>Shortage risks</span><span class="metric-icon red">!</span></div><strong id="shortages">—</strong><small>Products below 7 days of stock</small></article>
-      <article class="metric"><div class="metric-top"><span>Overstock risks</span><span class="metric-icon amber">⌁</span></div><strong id="overstocks">—</strong><small>Products above 45 days of stock</small></article>
+
+    <!-- OVERVIEW -->
+    <section class="tab-content active" id="tab-overview">
+      <div class="welcome-card">
+        <div>
+          <span class="welcome-label">BUSINESS INTELLIGENCE</span>
+          <h2>Your supply chain, at a glance.</h2>
+          <p>Make smarter decisions with demand forecasting, inventory analytics and supplier risk intelligence.</p>
+        </div>
+        <div class="welcome-symbol">◈</div>
+      </div>
+
+      <div class="metrics">
+        <article class="metric">
+          <div class="metric-top"><span>Total products</span><span class="metric-icon blue">▦</span></div>
+          <strong id="products">—</strong>
+          <small>Products in dataset</small>
+        </article>
+        <article class="metric">
+          <div class="metric-top"><span>Units sold (30 days)</span><span class="metric-icon purple">↗</span></div>
+          <strong id="units">—</strong>
+          <small>Latest 30-day period</small>
+        </article>
+        <article class="metric">
+          <div class="metric-top"><span>Shortage risks</span><span class="metric-icon red">!</span></div>
+          <strong id="shortages">—</strong>
+          <small>Products below 7 days of stock</small>
+        </article>
+        <article class="metric">
+          <div class="metric-top"><span>Overstock risks</span><span class="metric-icon amber">⌁</span></div>
+          <strong id="overstocks">—</strong>
+          <small>Products above 45 days of stock</small>
+        </article>
+      </div>
+
+      <div class="section-grid">
+        <article class="panel">
+          <div class="panel-head">
+            <div><h2>Demand forecast overview</h2><p>Predicted demand for the next seven days.</p></div>
+            <span class="tag">MACHINE LEARNING</span>
+          </div>
+          <div class="chart-wrap"><canvas id="overviewChart"></canvas></div>
+        </article>
+        <article class="panel quick-panel">
+          <div class="panel-head"><div><h2>Quick navigation</h2><p>Explore your business intelligence.</p></div></div>
+          <button class="quick-link" data-go="products"><span>▣</span><div><b>Explore products</b><small>Search and view product details</small></div><span>→</span></button>
+          <button class="quick-link" data-go="forecast"><span>⌁</span><div><b>Demand forecasting</b><small>Review product-level predictions</small></div><span>→</span></button>
+          <button class="quick-link" data-go="inventory"><span>▤</span><div><b>Inventory intelligence</b><small>Identify stock risks and reorder needs</small></div><span>→</span></button>
+          <button class="quick-link" data-go="delivery"><span>⇢</span><div><b>Supplier risk</b><small>Review delivery risk estimates</small></div><span>→</span></button>
+        </article>
+      </div>
+
+      <article class="panel">
+        <div class="panel-head">
+          <div><h2>Inventory health snapshot</h2><p>A quick look at your product stock position.</p></div>
+          <button class="text-button" data-go="inventory">View all inventory →</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Product</th><th>Current stock</th><th>Daily demand</th><th>Days of stock</th><th>Status</th></tr></thead>
+            <tbody id="overviewInventory"></tbody>
+          </table>
+        </div>
+      </article>
     </section>
-    <section class="panel" id="forecast-section"><div class="panel-head"><div><h2>Demand forecasting</h2><p>Machine-learning forecast for the next seven days.</p></div><span class="tag">SCIKIT-LEARN · RANDOM FOREST</span></div><div class="chart-wrap"><canvas id="forecastChart"></canvas></div><div id="forecastLegend" class="legend"></div></section>
-    <section class="panel" id="inventory-section"><div class="panel-head"><div><h2>Inventory intelligence</h2><p>Stock coverage and suggested replenishment.</p></div><span class="tag">LIVE DATA ANALYSIS</span></div><div class="table-wrap"><table><thead><tr><th>Product</th><th>Current stock</th><th>Avg. daily demand</th><th>Days of stock</th><th>Suggested reorder</th><th>Status</th></tr></thead><tbody id="inventoryTable"></tbody></table></div></section>
-    <section class="panel" id="delivery-section"><div class="panel-head"><div><h2>Supplier delivery risk</h2><p>Model estimates probability of a delivery delay from order characteristics.</p></div><span class="tag">CLASSIFICATION MODEL</span></div><div class="table-wrap"><table><thead><tr><th>Order</th><th>Supplier</th><th>Distance (km)</th><th>Reliability</th><th>Delay probability</th><th>Risk</th></tr></thead><tbody id="deliveryTable"></tbody></table></div></section>
-    <section class="panel assistant-panel" id="assistant-section"><div class="panel-head"><div><h2>✧ AI business assistant</h2><p>Ask questions about the current dashboard data.</p></div><span class="tag">GEMINI READY</span></div><div class="suggestions"><button class="suggestion">Which products need replenishment?</button><button class="suggestion">Summarize the supply chain risks.</button><button class="suggestion">What should the business prioritize?</button></div><div class="chat-row"><input id="question" placeholder="Ask about demand, inventory or supplier risks..."><button class="btn primary" id="askBtn">Ask AI ↗</button></div><div id="answer" class="answer" hidden></div><small class="footnote">Without a Gemini API key, the assistant uses a transparent local fallback based on dashboard metrics.</small></section>
+
+    <!-- PRODUCTS -->
+    <section class="tab-content" id="tab-products">
+      <div class="section-intro">
+        <div><h2>Product intelligence</h2><p>Search products and explore their sales, inventory and forecast information.</p></div>
+        <span class="tag">PRODUCT EXPLORER</span>
+      </div>
+
+      <article class="panel">
+        <div class="search-heading"><div><h2>Find a product</h2><p>Search using a product name or product ID.</p></div></div>
+        <div class="search-box">
+          <span>⌕</span>
+          <input id="productSearch" type="search" placeholder="Search product, e.g. Rice 5kg or P001..." autocomplete="off">
+          <button id="clearProductSearch" class="clear-search">Clear</button>
+        </div>
+        <div id="productCount" class="result-count">Loading products...</div>
+        <div id="productResults" class="product-grid"></div>
+      </article>
+
+      <article class="panel" id="productDetailPanel">
+        <div class="panel-head"><div><h2>Product details</h2><p>Select a product above to see its business intelligence.</p></div></div>
+        <div id="productDetails" class="empty-state">Select a product to view its details.</div>
+      </article>
+    </section>
+
+    <!-- FORECAST -->
+    <section class="tab-content" id="tab-forecast">
+      <div class="section-intro">
+        <div><h2>Demand forecasting</h2><p>Explore machine-learning predictions for individual products.</p></div>
+        <span class="tag">RANDOM FOREST MODEL</span>
+      </div>
+      <article class="panel">
+        <div class="panel-head"><div><h2>Forecast product search</h2><p>Search for a product to isolate its forecast.</p></div></div>
+        <div class="search-box">
+          <span>⌕</span>
+          <input id="forecastSearch" type="search" placeholder="Search product name or ID...">
+        </div>
+        <div class="filter-row">
+          <label for="forecastSelect">Select product</label>
+          <select id="forecastSelect"><option value="all">All products</option></select>
+        </div>
+        <div class="chart-wrap large-chart"><canvas id="forecastChart"></canvas></div>
+        <div id="forecastLegend" class="legend"></div>
+        <div id="forecastDetails" class="forecast-details"></div>
+      </article>
+    </section>
+
+    <!-- INVENTORY -->
+    <section class="tab-content" id="tab-inventory">
+      <div class="section-intro">
+        <div><h2>Inventory intelligence</h2><p>Monitor stock coverage, shortage risks and replenishment recommendations.</p></div>
+        <span class="tag">LIVE DATA ANALYSIS</span>
+      </div>
+      <div class="metrics compact-metrics">
+        <article class="metric"><div class="metric-top"><span>Products monitored</span></div><strong id="invTotal">—</strong></article>
+        <article class="metric"><div class="metric-top"><span>Shortage alerts</span></div><strong id="invShortage" class="danger-text">—</strong></article>
+        <article class="metric"><div class="metric-top"><span>Overstock alerts</span></div><strong id="invOverstock" class="warning-text">—</strong></article>
+      </div>
+      <article class="panel">
+        <div class="panel-head"><div><h2>Product stock analysis</h2><p>Search and filter inventory records.</p></div></div>
+        <div class="search-box">
+          <span>⌕</span>
+          <input id="inventorySearch" type="search" placeholder="Search inventory by product name or ID...">
+        </div>
+        <div class="filter-row">
+          <label for="inventoryFilter">Stock status</label>
+          <select id="inventoryFilter">
+            <option value="all">All statuses</option>
+            <option value="healthy">Healthy</option>
+            <option value="low">Low</option>
+            <option value="shortage">Shortage</option>
+            <option value="overstock">Overstock</option>
+          </select>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Product</th><th>Current stock</th><th>Avg. daily demand</th><th>Days of stock</th><th>Suggested reorder</th><th>Status</th></tr></thead>
+            <tbody id="inventoryTable"></tbody>
+          </table>
+        </div>
+        <div id="inventoryCount" class="result-count"></div>
+      </article>
+    </section>
+
+    <!-- SUPPLIER RISK -->
+    <section class="tab-content" id="tab-delivery">
+      <div class="section-intro">
+        <div><h2>Supplier delivery risk</h2><p>Analyze supplier reliability and estimated delivery delays.</p></div>
+        <span class="tag">CLASSIFICATION MODEL</span>
+      </div>
+      <article class="panel">
+        <div class="panel-head"><div><h2>Supplier and order search</h2><p>Search by supplier name or order ID.</p></div></div>
+        <div class="search-box">
+          <span>⌕</span>
+          <input id="deliverySearch" type="search" placeholder="Search supplier or order ID...">
+        </div>
+        <div class="filter-row">
+          <label for="deliveryFilter">Risk level</label>
+          <select id="deliveryFilter">
+            <option value="all">All risk levels</option>
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Order</th><th>Supplier</th><th>Distance (km)</th><th>Reliability</th><th>Delay probability</th><th>Risk</th></tr></thead>
+            <tbody id="deliveryTable"></tbody>
+          </table>
+        </div>
+        <div id="deliveryCount" class="result-count"></div>
+      </article>
+    </section>
+
+    <!-- AI ASSISTANT -->
+    <section class="tab-content" id="tab-assistant">
+      <div class="section-intro">
+        <div><h2>AI business assistant</h2><p>Ask questions and get insights based on your current business data.</p></div>
+        <span class="tag">GEMINI AI</span>
+      </div>
+      <article class="panel assistant-panel">
+        <div class="assistant-banner"><div class="assistant-avatar">✧</div><div><b>Your SupplyChain AI assistant</b><small>Ask about demand, stock, suppliers and business priorities.</small></div></div>
+        <div class="suggestions">
+          <button class="suggestion">Which products need replenishment?</button>
+          <button class="suggestion">Summarize the supply chain risks.</button>
+          <button class="suggestion">What should the business prioritize?</button>
+        </div>
+        <div class="chat-row">
+          <input id="question" placeholder="Ask about demand, inventory or supplier risks..." autocomplete="off">
+          <button class="btn primary" id="askBtn">Ask AI ↗</button>
+        </div>
+        <div id="answer" class="answer" hidden></div>
+        <small class="footnote">The assistant uses Gemini when configured, with a transparent local fallback when available.</small>
+      </article>
+    </section>
+
     <footer>SupplyChain AI <span>Predictive insights for smarter business decisions.</span></footer>
   </main>
+
   <script src="/static/app.js"></script>
-</body></html>
+</body>
+</html>
